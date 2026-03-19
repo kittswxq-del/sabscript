@@ -1,0 +1,2 @@
+# sabscript
+steal a brainrot
